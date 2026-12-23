@@ -1,0 +1,9 @@
+{
+  "name": "AMIGO AI",
+  "short_name": "AMIGO AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120c23",
+  "theme_color": "#120c23",
+  "description": "AMIGO AI — projeto de tradução de voz."
+}
